@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # KidLearn — Android App Setup Guide
 
 This project turns the KidLearn React web app into a real installable **Android app** (APK/AAB) that you can upload to **Google Play Store**, using [Capacitor](https://capacitorjs.com/).
@@ -113,3 +114,6 @@ kidlearn-app/
 ├── capacitor.config.ts
 └── android/              ← created after `npx cap add android`
 ```
+=======
+# KidLearningApp
+>>>>>>> b58a9402e384ddf0fc777deeb4e9ecc52c14d218
